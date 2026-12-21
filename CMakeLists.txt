@@ -11,6 +11,8 @@ qt_add_executable(cdplus_gen
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    packet.h
+    info_cdp.h
 )
 
 target_link_libraries(cdplus_gen
